@@ -1,0 +1,3 @@
+{"name":"secure-auth-api","private":true,"type":"module",
+"scripts":{"start":"node --env-file=.env server.js","make-admin":"node --env-file=.env make-admin.js"},
+"dependencies":{"bcryptjs":"^3.0.2","cookie-parser":"^1.4.7","express":"^5.1.0","express-rate-limit":"^7.5.0","helmet":"^8.1.0","jsonwebtoken":"^9.0.2","mongoose":"^8.15.0","nodemailer":"^8.0.0"}}

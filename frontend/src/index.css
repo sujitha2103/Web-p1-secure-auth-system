@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body { font-family: 'Atkinson Hyperlegible', sans-serif; background: #e7eeec; color: #102a33; }
+@layer components {
+  .field { @apply mt-1 block w-full border-b-2 border-slate-300 bg-transparent py-2 outline-none focus:border-teal-700; }
+  .code { @apply text-center text-3xl tracking-[0.5em]; }
+  .btn { @apply w-full rounded-md bg-[#0d4f4a] py-3 font-bold text-white hover:bg-[#093a36] disabled:opacity-50; }
+  .link { @apply cursor-pointer text-[#0d4f4a] underline; }
+}
