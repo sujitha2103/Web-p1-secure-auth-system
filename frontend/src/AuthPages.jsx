@@ -12,6 +12,8 @@ function useForm() {
         onChange={e => set({ ...values, [key]: e.target.value })} {...extra} />
     </label>
   );
+
+  
   const submit = fn => async e => {
     e.preventDefault(); setError(''); setBusy(true);
     try { await fn(values); } catch (err) { setError(err.message); } finally { setBusy(false); }

@@ -1,8 +1,28 @@
 @import "tailwindcss";
-body { font-family: 'Atkinson Hyperlegible', sans-serif; background: #e7eeec; color: #102a33; }
-@layer components {
-  .field { @apply mt-1 block w-full border-b-2 border-slate-300 bg-transparent py-2 outline-none focus:border-teal-700; }
-  .code { @apply text-center text-3xl tracking-[0.5em]; }
-  .btn { @apply w-full rounded-md bg-[#0d4f4a] py-3 font-bold text-white hover:bg-[#093a36] disabled:opacity-50; }
-  .link { @apply cursor-pointer text-[#0d4f4a] underline; }
+
+body { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; }
+
+main:has(form) {
+  min-height: 100vh; display: flex; justify-content: center; align-items: center;
+  padding: 16px; background: linear-gradient(135deg, #4f46e5, #9333ea, #db2777);
 }
+main:has(form) > div {
+  width: 100%; max-width: 400px; padding: 36px; background: white;
+  color: #1e1b4b; border-radius: 20px; box-shadow: 0 20px 50px rgb(0 0 0 / 0.3);
+}
+main:has(form) h1 { font-size: 30px; font-weight: 700; text-align: center; margin-bottom: 16px; }
+main:has(form) > div > p { text-align: center; margin-bottom: 16px; }
+main:has(form) form { display: flex; flex-direction: column; gap: 18px; }
+.field {
+  display: block; width: 100%; margin-top: 6px; padding: 12px;
+  border: 2px solid #ddd6fe; border-radius: 10px;
+}
+.field:focus { border-color: #9333ea; outline: none; }
+.code { text-align: center; font-size: 26px; letter-spacing: 8px; }
+.btn {
+  width: 100%; padding: 13px; border-radius: 10px; color: white; font-weight: 700;
+  cursor: pointer; background: linear-gradient(90deg, #4f46e5, #db2777);
+}
+.btn:disabled { opacity: 0.5; }
+main:has(form) > div > div { display: flex; justify-content: space-between; margin-top: 22px; }
+.link { color: #6d28d9; text-decoration: underline; cursor: pointer; }
